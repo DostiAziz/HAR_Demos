@@ -1,6 +1,6 @@
-numpy
-pandas
-aeon==0.1.0rc0
+aeon
 claspy
 stumpy
 ruptures
+numpy
+pandas
